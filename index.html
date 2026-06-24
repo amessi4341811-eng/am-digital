@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A.M Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+
+<div class="content">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo-ring">
+      <div class="logo-inner">⚡</div>
+    </div>
+    <div class="brand-name">A.M Digital</div>
+    <div class="brand-sub">Web Design & Digital Services</div>
+    <div class="divider"><span>✦</span></div>
+    <div class="tagline">
+      أي مشروع وأي تصميم تريده<br>
+      أرسله إليّ بلينك فقط ✨<br>
+      <br>
+      <small style="color:#4a7a7a;font-size:13px;">نحول أفكارك إلى واقع رقمي احترافي</small>
+    </div>
+    <div class="scroll-hint">▼ اكتشف خدماتنا ▼</div>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="section">
+    <div class="section-title">
+      <h2>✦ خدماتنا ✦</h2>
+      <p>OUR SERVICES</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" onclick="openModal('wedding')">
+        <div class="service-icon">💍</div>
+        <div class="service-name">دعوة فرح رقمية</div>
+        <div class="service-price">من ٨٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('biolink')">
+        <div class="service-icon">🔗</div>
+        <div class="service-name">Bio Link</div>
+        <div class="service-price">من ٤٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('menu')">
+        <div class="service-icon">🍽️</div>
+        <div class="service-name">منيو مطعم</div>
+        <div class="service-price">من ٨٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('smartlife')">
+        <div class="service-icon">💡</div>
+        <div class="service-name">Smart Life</div>
+        <div class="service-price">من ٩٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('designer')">
+        <div class="service-icon">🎨</div>
+        <div class="service-name">موقع مصمم ديكور</div>
+        <div class="service-price">من ١٢٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('english')">
+        <div class="service-icon">🇬🇧</div>
+        <div class="service-name">كورس إنجليزي 7 أيام</div>
+        <div class="service-price">من ٦٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('coding')">
+        <div class="service-icon">💻</div>
+        <div class="service-name">كورس برمجة</div>
+        <div class="service-price">من ٩٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('birthday')">
+        <div class="service-icon">🎂</div>
+        <div class="service-name">دعوة عيد ميلاد</div>
+        <div class="service-price">من ٥٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('photo')">
+        <div class="service-icon">📸</div>
+        <div class="service-name">كورس فوتوغرافيا</div>
+        <div class="service-price">من ٨٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('summary')">
+        <div class="service-icon">📄</div>
+        <div class="service-name">ملخص دراسي</div>
+        <div class="service-price">من ٣٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('personal')">
+        <div class="service-icon">🌐</div>
+        <div class="service-name">موقع شخصي</div>
+        <div class="service-price">من ١٤٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('portfolio')">
+        <div class="service-icon">🏛️</div>
+        <div class="service-name">صفحة بورتفوليو</div>
+        <div class="service-price">من ١٢٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('grilled')">
+        <div class="service-icon">🍖</div>
+        <div class="service-name">منيو مشويات</div>
+        <div class="service-price">من ٨٩ج</div>
+      </div>
+      <div class="service-card" onclick="openModal('business')">
+        <div class="service-icon">🏪</div>
+        <div class="service-name">صفحة بيزنس</div>
+        <div class="service-price">من ٩٩ج</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PACKAGES -->
+  <div class="packages-section">
+    <div class="section-title">
+      <h2>✦ الباقات ✦</h2>
+      <p>PACKAGES</p>
+    </div>
+
+    <div class="package-card package-bronze" onclick="orderPackage('البرونزية 🥉 - ٨٩ج')">
+      <div class="package-badge badge-bronze">BRONZE</div>
+      <div class="package-price price-bronze">٨٩ج</div>
+      <div class="package-name">الباقة البرونزية</div>
+      <ul class="package-features">
+        <li><span class="check">✦</span> صفحة واحدة بسيطة</li>
+        <li><span class="check">✦</span> تصميم احترافي</li>
+        <li><span class="check">✦</span> رفع على النت</li>
+        <li><span class="check">✦</span> لينك جاهز</li>
+      </ul>
+    </div>
+
+    <div class="package-card package-silver" onclick="orderPackage('الفضية 🥈 - ١٤٩ج')">
+      <div class="popular-tag">⭐ الأكثر طلباً</div>
+      <div class="package-badge badge-silver">SILVER</div>
+      <div class="package-price price-silver">١٤٩ج</div>
+      <div class="package-name">الباقة الفضية</div>
+      <ul class="package-features">
+        <li><span class="check">✦</span> صفحة متكاملة</li>
+        <li><span class="check">✦</span> عد تنازلي</li>
+        <li><span class="check">✦</span> موسيقى وحركات</li>
+        <li><span class="check">✦</span> رفع على النت</li>
+        <li><span class="check">✦</span> تعديل مجاني واحد</li>
+      </ul>
+    </div>
+
+    <div class="package-card package-gold" onclick="orderPackage('الذهبية 🥇 - ٢٤٩ج')">
+      <div class="package-badge badge-gold">GOLD</div>
+      <div class="package-price price-gold">٢٤٩ج</div>
+      <div class="package-name">الباقة الذهبية</div>
+      <ul class="package-features">
+        <li><span class="check">✦</span> صفحة فاخرة كاملة</li>
+        <li><span class="check">✦</span> تصميم مخصص 100%</li>
+        <li><span class="check">✦</span> موسيقى وتأثيرات</li>
+        <li><span class="check">✦</span> رفع على النت</li>
+        <li><span class="check">✦</span> تعديلات غير محدودة</li>
+        <li><span class="check">✦</span> دعم فني أسبوع</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-section">
+    <div class="section-title">
+      <h2>✦ تواصل معنا ✦</h2>
+      <p>CONTACT US</p>
+    </div>
+    <div class="social-grid">
+      <a class="social-btn btn-whatsapp" href="https://wa.me/201507213419">
+        📱 تواصل على واتساب
+      </a>
+      <a class="social-btn btn-insta" href="https://www.instagram.com/ahmed_mosaad_eg?igsh=MThxYmhzdW51cHFtcA==">
+        📸 انستجرام
+      </a>
+      <a class="social-btn btn-tiktok" href="https://www.tiktok.com/@ahmed.mosaad3?_r=1&_t=ZS-974tGLyRstU">
+        🎵 تيك توك
+      </a>
+      <a class="social-btn btn-facebook" href="https://www.facebook.com/share/1Jgp6dj4o4/">
+        👤 فيسبوك
+      </a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>A.M Digital</span> © 2026<br>
+    نحول أفكارك إلى واقع ✨
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-emoji" class="modal-emoji"></div>
+    <div id="modal-name" class="modal-name"></div>
+    <div id="modal-desc" class="modal-desc"></div>
+    <div id="modal-price-box" class="modal-price-box"></div><br>
+    <a id="modal-preview" class="preview-btn" href="mossad.html" target="_blank">👁️ شوف المشروع</a>
+    <a id="modal-order" class="order-btn" href="#" target="_blank">📱 اطلب دلوقتي على واتساب</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

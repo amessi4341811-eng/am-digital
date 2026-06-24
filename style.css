@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Cairo',sans-serif;background:#0a0a0a;color:#e8e0d0;overflow-x:hidden;}
+.particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;}
+.particle{position:absolute;border-radius:50%;animation:floatUp linear infinite;}
+@keyframes floatUp{0%{transform:translateY(100vh);opacity:0;}10%{opacity:1;}90%{opacity:0.5;}100%{transform:translateY(-100px);opacity:0;}}
+.content{position:relative;z-index:1;}
+
+/* HEADER */
+.header{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;background:radial-gradient(ellipse at center,#001a1a 0%,#0a0a0a 70%);position:relative;overflow:hidden;}
+.header::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:400px;height:400px;background:radial-gradient(circle,rgba(0,200,200,0.1) 0%,transparent 70%);border-radius:50%;animation:glow 4s ease-in-out infinite;}
+@keyframes glow{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:0.5;}50%{transform:translate(-50%,-50%) scale(1.3);opacity:1;}}
+.logo-ring{width:120px;height:120px;border-radius:50%;border:2px solid #00c8c8;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;animation:rotateBorder 4s ease-in-out infinite;box-shadow:0 0 30px rgba(0,200,200,0.3);}
+@keyframes rotateBorder{0%,100%{box-shadow:0 0 20px rgba(0,200,200,0.3);}50%{box-shadow:0 0 50px rgba(0,200,200,0.7);}}
+.logo-inner{width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,#001515,#002525);display:flex;align-items:center;justify-content:center;font-size:40px;}
+.brand-name{font-size:34px;font-weight:700;background:linear-gradient(135deg,#00c8c8,#a0ffff,#00a0a0);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:3px;margin-bottom:5px;}
+.brand-sub{font-size:12px;color:#7a9a9a;letter-spacing:4px;text-transform:uppercase;margin-bottom:20px;}
+.divider{display:flex;align-items:center;gap:10px;margin:15px 0;width:80%;}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,#00c8c8,transparent);}
+.divider span{color:#00c8c8;font-size:16px;}
+.tagline{font-size:16px;color:#c8d8d8;line-height:1.8;text-align:center;padding:0 20px;}
+.scroll-hint{margin-top:40px;color:#00c8c8;font-size:13px;animation:bounce 2s ease-in-out infinite;letter-spacing:2px;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(8px);}}
+
+/* SERVICES */
+.section{padding:50px 20px;background:#0d0d0d;}
+.section-title{text-align:center;margin-bottom:35px;}
+.section-title h2{font-size:24px;background:linear-gradient(135deg,#00c8c8,#a0ffff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px;}
+.section-title p{font-size:12px;color:#4a7a7a;letter-spacing:3px;}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.service-card{background:linear-gradient(135deg,#001515,#001a1a);border:1px solid rgba(0,200,200,0.2);border-radius:20px;padding:20px 15px;text-align:center;transition:transform 0.2s;cursor:pointer;}
+.service-card:active{transform:scale(0.95);border-color:#00c8c8;}
+.service-icon{font-size:32px;margin-bottom:10px;}
+.service-name{font-size:13px;font-weight:600;color:#e8e0d0;margin-bottom:5px;}
+.service-price{font-size:14px;font-weight:700;background:linear-gradient(135deg,#00c8c8,#a0ffff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;top:0;right:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:999;justify-content:center;align-items:center;padding:20px;}
+.modal-overlay.active{display:flex;}
+.modal-box{background:#0d1515;border:1px solid #00c8c8;border-radius:25px;padding:30px 20px;max-width:420px;width:100%;text-align:center;position:relative;animation:popIn 0.3s ease;max-height:90vh;overflow-y:auto;}
+@keyframes popIn{from{transform:scale(0.85);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal-close{position:absolute;top:15px;left:15px;background:#1a2525;border:none;color:#ffffff;font-size:18px;width:32px;height:32px;border-radius:50%;cursor:pointer;font-family:'Cairo',sans-serif;}
+.modal-emoji{font-size:50px;margin-bottom:10px;}
+.modal-name{font-size:22px;font-weight:700;color:#ffffff;margin-bottom:8px;}
+.modal-desc{font-size:14px;color:#aaaaaa;line-height:1.8;margin-bottom:15px;}
+.modal-price-box{display:inline-block;background:linear-gradient(135deg,#00c8c8,#a0ffff);color:#0a0a0a;font-weight:900;font-size:18px;padding:8px 25px;border-radius:50px;margin-bottom:20px;}
+.preview-btn{display:block;width:100%;padding:14px;background:linear-gradient(135deg,#1a3a3a,#0d2525);color:#00c8c8;font-weight:700;font-size:15px;border-radius:15px;text-decoration:none;font-family:'Cairo',sans-serif;margin-bottom:12px;border:1px solid #00c8c8;}
+.order-btn{display:block;width:100%;padding:14px;background:linear-gradient(135deg,#00aa44,#00cc55);color:#ffffff;font-weight:700;font-size:16px;border-radius:50px;text-decoration:none;font-family:'Cairo',sans-serif;}
+
+/* PACKAGES */
+.packages-section{padding:50px 20px;background:radial-gradient(ellipse at center,#001212 0%,#0a0a0a 70%);}
+.package-card{border-radius:25px;padding:25px 20px;margin-bottom:20px;cursor:pointer;transition:transform 0.2s;position:relative;overflow:hidden;}
+.package-card:active{transform:scale(0.97);}
+.package-bronze{background:linear-gradient(135deg,#0f0a00,#1a1200);border:1px solid #cd7f32;}
+.package-silver{background:linear-gradient(135deg,#0f0f0f,#1a1a1a);border:2px solid #c0c0c0;box-shadow:0 0 25px rgba(192,192,192,0.15);}
+.package-gold{background:linear-gradient(135deg,#001515,#001f1f);border:2px solid #00c8c8;box-shadow:0 0 35px rgba(0,200,200,0.25);}
+.popular-tag{position:absolute;top:15px;left:15px;background:linear-gradient(135deg,#00c8c8,#a0ffff);color:#0a0a0a;font-size:10px;font-weight:700;padding:4px 12px;border-radius:10px;letter-spacing:1px;}
+.package-badge{display:inline-block;padding:5px 15px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:15px;letter-spacing:2px;}
+.badge-bronze{background:rgba(205,127,50,0.2);color:#cd7f32;}
+.badge-silver{background:rgba(192,192,192,0.2);color:#c0c0c0;}
+.badge-gold{background:rgba(0,200,200,0.2);color:#00c8c8;}
+.package-price{font-size:42px;font-weight:700;margin-bottom:5px;}
+.price-bronze{color:#cd7f32;}
+.price-silver{color:#c0c0c0;}
+.price-gold{background:linear-gradient(135deg,#00c8c8,#a0ffff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.package-name{font-size:18px;font-weight:700;color:#e8e0d0;margin-bottom:15px;}
+.package-features{list-style:none;text-align:right;}
+.package-features li{padding:8px 0;font-size:14px;color:#a0b2b2;border-bottom:1px solid rgba(0,200,200,0.1);display:flex;align-items:center;gap:8px;}
+.package-features li:last-child{border-bottom:none;}
+.check{color:#00c8c8;}
+
+/* CONTACT */
+.contact-section{padding:50px 20px;background:#0a0a0a;}
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.social-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px;border-radius:15px;text-decoration:none;font-size:14px;font-weight:600;font-family:'Cairo',sans-serif;border:none;cursor:pointer;transition:transform 0.2s;}
+.social-btn:active{transform:scale(0.95);}
+.btn-whatsapp{background:linear-gradient(135deg,#00aa44,#00cc55);color:white;grid-column:span 2;font-size:17px;padding:18px;border-radius:50px;animation:btnPulse 3s ease-in-out infinite;}
+@keyframes btnPulse{0%,100%{box-shadow:0 8px 25px rgba(0,170,68,0.4);}50%{box-shadow:0 8px 40px rgba(0,204,85,0.7);}}
+.btn-insta{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:white;}
+.btn-tiktok{background:#000;color:white;border:1px solid #333;}
+.btn-facebook{background:linear-gradient(135deg,#1877f2,#0a5fd8);color:white;grid-column:span 2;border-radius:15px;}
+.footer{padding:30px 20px;text-align:center;background:#050505;color:#2a3a3a;font-size:12px;letter-spacing:2px;}
+.footer span{background:linear-gradient(135deg,#00c8c8,#a0ffff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
